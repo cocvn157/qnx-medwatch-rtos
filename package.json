@@ -1,0 +1,36 @@
+{
+  "name": "qnx-medwatch-rtos",
+  "version": "1.0.0",
+  "description": "QNX Neutrino deterministic closed-loop infusion & ventilator/surgical arm watchdog with dual-sensor 2-of-2 voting, timer_create/SIGEV_PULSE jitter verification, and IEC 62304 safety codelab",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luu Quoc Trung (@cocvn157)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cocvn157/qnx-medwatch-rtos.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
